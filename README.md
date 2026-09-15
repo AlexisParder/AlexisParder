@@ -24,14 +24,14 @@
 
 ## `// PROJECTS`
 
-**42 — showcase**
+**42 - showcase**
 
 <table width="100%">
 <tr>
 <td width="50%" valign="top">
 
 ### [`ft_transcendence`](https://github.com/AlexisParder/ft_transcendence)
-Multiplayer — full-stack web app.
+Multiplayer - full-stack web app.
 
 </td>
 <td width="50%" valign="top">
@@ -59,7 +59,7 @@ IRC server in C++.
 <td width="50%" valign="top">
 
 ### [`Inception`](https://github.com/AlexisParder/42_inception)
-Dockerized infra — NGINX, WordPress, MariaDB.
+Dockerized infra - NGINX, WordPress, MariaDB.
 
 </td>
 <td width="50%" valign="top">
@@ -74,14 +74,14 @@ Dockerized infra — NGINX, WordPress, MariaDB.
 <td width="50%" valign="top">
 
 ### [`Maneyge`](https://github.com/AlexisParder/Maneyge)
-Full-stack PHP app — finances, shared calendar, todo system.
+Full-stack PHP app - finances, shared calendar, todo system.
 
 </td>
 <td width="50%" valign="top">
 
 
 ### [`LessHumanity` (in dev)](https://github.com/PARDER-Games/LessHumanity)
-Post-apocalyptic survival game in Unreal Engine 5 — not yet public.
+Post-apocalyptic survival game in Unreal Engine 5 - not yet public.
 
 </td>
 </tr>
