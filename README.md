@@ -38,7 +38,7 @@ Multiplayer - full-stack web app.
 <td width="50%" valign="top">
 
 ### [`cub3d`](https://github.com/AlexisParder/42_cub3D)
-Raycasting 3D engine in C (MiniLibX).
+Raycasting 3D engine in C.
 
 </td>
 </tr>
@@ -75,7 +75,7 @@ Dockerized infra - NGINX, WordPress, MariaDB.
 <td width="50%" valign="top">
 
 ### [`Maneyge`](https://github.com/AlexisParder/Maneyge)
-Full-stack PHP app - finances, shared calendar, todo system.
+Full-stack web app - finances, shared calendar, todo system.
 
 </td>
 <td width="50%" valign="top">
