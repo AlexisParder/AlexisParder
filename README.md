@@ -119,7 +119,7 @@ Jeu de survie post-apocalyptique sous Unreal Engine 5.
 </td>
 <td width="50%" valign="top">
 
-### `Jeu d'horreur coop` (en cours)
+### [`Jeu d'horreur coop`](https://github.com/PARDER-Games/HorrorGame) (en cours)
 Jeu d'horreur à la première personne sous Unreal Engine 5, en solo ou jusqu'à 4 joueurs. Il faut relancer des générateurs pour s'échapper d'une forêt autour d'un manoir, avec quatre monstres aux comportements différents.
 
 </td>
